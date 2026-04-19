@@ -2,10 +2,3 @@
   "parent": "vgtmod:block/pink_garnet_block"
 }
 
-//{
-//  "parent": "minecraft:block/cube_all",
-//  "textures": {
-//      "all": "vgtmod:block/pink_garnet_block "
-//  }
-//}
-
