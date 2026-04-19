@@ -29,8 +29,6 @@ public class ModBlocks {
                 new BlockItem(block, new Item.Settings()));
     }
 
-    public static void registerItem() {}
-
     public static void registerModBlocks() {
         Vgtmod.LOGGER.info("Registering Mod Blocks for " + Vgtmod.MOD_ID);
 
