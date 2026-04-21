@@ -1,6 +1,7 @@
 package com.logen_relogen.tutorialmod;
 
 import com.logen_relogen.tutorialmod.block.ModBlocks;
+import com.logen_relogen.tutorialmod.item.ModItemGroups;
 import com.logen_relogen.tutorialmod.item.ModItems;
 import net.fabricmc.api.ModInitializer;
 
@@ -17,7 +18,7 @@ public class Vgtmod implements ModInitializer {
 
 	@Override
 	public void onInitialize() {
-		LOGGER.info("Hello Fabric world!");
+		ModItemGroups.registerItemGroups();
 		ModItems.registerModItems();
 		ModBlocks.registerModBlocks();
 	}
