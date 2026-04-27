@@ -1,6 +1,10 @@
 {
   "item.vgtmod.pink_garnet": "Pink Garnet",
   "item.vgtmod.raw_pink_garnet": "Raw Pink Garnet",
+  "item.vgtmod.chisel": "Chisel",
+  "item.vgtmod.cauliflower": "The CAULIFLOWER",
+
+  "block.vgtmod.magic_block": "Magic Block",
 
   "block.vgtmod.pink_garnet_block": "Block of Pink Garnet",
   "block.vgtmod.raw_pink_garnet_block": "Block of Pink Garnet",
