@@ -2,9 +2,13 @@
   "item.vgtmod.pink_garnet": "Pink Garnet",
   "item.vgtmod.raw_pink_garnet": "Raw Pink Garnet",
   "item.vgtmod.chisel": "Chisel",
-  "item.vgtmod.cauliflower": "The CAULIFLOWER",
 
-  "block.vgtmod.magic_block": "Magic Block",
+  "item.vgtmod.cauliflower": "The CAULIFLOWER",
+  "item.vgtmod.starlight_ashes": "The CAULIFLOWER",
+
+  "tooltip.vgtmod.magic_block.tooltip": "How to magic",
+
+  "block.vgtmod.magic_block": "Magic §9Block§r block",
 
   "block.vgtmod.pink_garnet_block": "Block of Pink Garnet",
   "block.vgtmod.raw_pink_garnet_block": "Block of Pink Garnet",
@@ -12,6 +16,10 @@
   "block.vgtmod.pink_garnet_ore": "Pink Garnet Ore",
   "block.vgtmod.pink_garnet_deepslate_ore": "Raw Pink Garnet Deepslate Ore",
 
+  "tooltip.vgtmod.chisel.shift_down":"Advanced Information",
+  "tooltip.vgtmod.chisel.shift_up":"Oga buga? Press §9Shift§r",
+
+  "tooltip.vgtmod.cauliflower.tooltip": "Tasty",
 
   "itemgroup.vgtmod.pink_garnet_blocks": "Blocks of Pink Garnet ",
   "itemgroup.vgtmod.pink_garnet_items": "Pink Garnet Items"
