@@ -10,19 +10,38 @@
 
   "block.vgtmod.magic_block": "Magic §9Block§r block",
 
+  "block.vgtmod.pink_garnet_stairs": "Pink Garnet Stairs",
+  "block.vgtmod.pink_garnet_slab": "Pink Garnet Slab",
+
+  "block.vgtmod.pink_garnet_button": "Pink Garnet Button",
+  "block.vgtmod.pink_garnet_pressure_plate": "Pink Garnet Pressure Plate",
+
+  "block.vgtmod.pink_garnet_fence": "Pink Garnet Fence",
+  "block.vgtmod.pink_garnet_fence_gate": "Pink Garnet Fence Gate",
+  "block.vgtmod.pink_garnet_wall": "Pink Garnet Wall",
+
+  "block.vgtmod.pink_garnet_door": "Pink Garnet Door",
+  "block.vgtmod.pink_garnet_trapdoor": "Pink Garnet Trapdoor",
+
   "block.vgtmod.pink_garnet_block": "Block of Pink Garnet",
   "block.vgtmod.raw_pink_garnet_block": "Block of Pink Garnet",
 
   "block.vgtmod.pink_garnet_ore": "Pink Garnet Ore",
   "block.vgtmod.pink_garnet_deepslate_ore": "Raw Pink Garnet Deepslate Ore",
 
+  "block.vgtmod.pink_garnet_lamp": "Pibk Garnet Lamp",
+
   "tooltip.vgtmod.chisel.shift_down":"Advanced Information",
   "tooltip.vgtmod.chisel.shift_up":"Oga buga? Press §9Shift§r",
 
   "tooltip.vgtmod.cauliflower.tooltip": "Tasty",
 
+
+
   "itemgroup.vgtmod.pink_garnet_blocks": "Blocks of Pink Garnet ",
   "itemgroup.vgtmod.pink_garnet_items": "Pink Garnet Items"
+
+
 }
 
 
